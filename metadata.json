@@ -1,0 +1,7 @@
+{
+  "name": "Route Nexus",
+  "description": "Intelligent AI-driven ticket routing and classification system with futuristic neural interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
